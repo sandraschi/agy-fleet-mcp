@@ -13,3 +13,8 @@ reports/
 # on every pack. Never hand-edit, never commit.
 mcpb/src/
 
+
+build/
+node_modules/
+webapp/node_modules/
+web_sota/node_modules/
