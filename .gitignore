@@ -18,3 +18,9 @@ build/
 node_modules/
 webapp/node_modules/
 web_sota/node_modules/
+
+# Fleet backup artifacts (BUG-097; see mcp-central-docs/standards/GIT_AND_GITHUB.md)
+*.bak
+*.bak.*
+*.bak-*
+*.bak-sync
