@@ -5,7 +5,7 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "agy-fleet-mcp"
 version = "0.2.0"
-description = "FastMCP 3.2 fleet bridge â€” sync and manage MCP servers for Antigravity CLI (agy) and Gemini config"
+description = "FastMCP 3.2 fleet bridge - sync and manage MCP servers for Antigravity CLI (agy) and Gemini config"
 readme = "README.md"
 requires-python = ">=3.11"
 license = { text = "MIT" }
